@@ -1,0 +1,59 @@
+/* Container for the movie card details */
+.movie-container {
+	display: flex;
+	flex-direction: row;
+	gap: 2rem;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+	padding: 2rem;
+	max-width: 700px;
+	margin: 2rem auto;
+	align-items: flex-start;
+}
+
+.movie-container img {
+	width: 220px;
+	height: auto;
+	border-radius: 8px;
+	box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+	object-fit: cover;
+}
+
+.movie-container label {
+	display: block;
+	font-weight: 600;
+	color: #444;
+	margin-top: 1.2em;
+	margin-bottom: 0.2em;
+	letter-spacing: 0.5px;
+}
+
+.movie-container p {
+	margin: 0 0 0.5em 0;
+	color: #222;
+	font-size: 1.05rem;
+	line-height: 1.5;
+	background: #f7f7f7;
+	padding: 0.5em 0.8em;
+	border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+	.movie-container {
+		flex-direction: column;
+		padding: 1rem;
+		gap: 1rem;
+	}
+	.movie-container img {
+		width: 100%;
+		max-width: 320px;
+		margin: 0 auto;
+		display: block;
+	}
+}
+button:disabled {
+  background-color: #ccc;
+  color : darkgray;
+  cursor: not-allowed;
+}

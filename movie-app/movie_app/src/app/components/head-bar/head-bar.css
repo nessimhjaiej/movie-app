@@ -1,0 +1,42 @@
+.head-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 22px;
+  background:
+    linear-gradient(120deg, rgba(0, 245, 255, 0.08), rgba(255, 63, 164, 0.08)),
+    rgba(11, 16, 33, 0.82);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 63, 164, 0.35);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.head-container h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  letter-spacing: 0.6px;
+  color: var(--text);
+  text-transform: uppercase;
+}
+
+.head-container button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.1rem;
+  box-shadow:
+    0 0 18px rgba(0, 245, 255, 0.35),
+    0 0 26px rgba(255, 63, 164, 0.25);
+}
+
+.head-container button:hover {
+  transform: translateY(-1px);
+}
+
+.head-container fa-icon {
+  color: #081024;
+  font-size: 1rem;
+}

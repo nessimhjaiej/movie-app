@@ -1,0 +1,7 @@
+<div class="search-container">
+    <input type="text" placeholder="Search movies..." #search 
+    (input)="updateMovieList(search.value) "/>
+    <button>
+        <fa-icon [icon]="faMagnifyingGlass"></fa-icon>
+    </button>
+</div>   

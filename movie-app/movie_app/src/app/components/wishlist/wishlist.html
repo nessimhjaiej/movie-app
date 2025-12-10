@@ -1,0 +1,16 @@
+<div class="wishlist">
+  @if (wishlist.length) {
+    @for (movie of wishlist; track movie.id) {
+      <div class="wish-card">
+        <img class="poster" src="https://image.tmdb.org/t/p/w300/{{ movie.poster_path }}" alt="{{ movie.title }}">
+        <div class="wish-details">
+          <h3>{{ movie.title }}</h3>
+          <p class="release">Release: {{ movie.release_date }}</p>
+          <p class="overview">{{ movie.overview }}</p>
+        </div>
+      </div>
+    }
+  } @else {
+    <p class="empty">Votre wishlist est vide.</p>
+  }
+</div>

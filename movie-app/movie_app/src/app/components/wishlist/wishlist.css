@@ -1,0 +1,72 @@
+.wishlist {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 26px;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(0, 245, 255, 0.14), transparent 36%),
+    radial-gradient(circle at 85% 0%, rgba(255, 63, 164, 0.16), transparent 40%),
+    linear-gradient(135deg, #131f36 0%, #1d2f4d 100%);
+  min-height: 100vh;
+}
+
+.wish-card {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 18px;
+  align-items: start;
+  background: linear-gradient(145deg, #f4f8ff, #e7f1ff);
+  border: 1px solid rgba(11, 16, 33, 0.08);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+.wish-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 34px rgba(0, 0, 0, 0.45), 0 0 24px rgba(0, 245, 255, 0.22);
+  filter: brightness(1.03);
+}
+
+.poster {
+  width: 150px;
+  height: 225px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 18px rgba(0, 245, 255, 0.2);
+}
+
+.wish-details {
+  color: #0b1021;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wish-details h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  letter-spacing: 0.3px;
+}
+
+.release {
+  margin: 0;
+  color: var(--accent-warm);
+  font-size: 0.97rem;
+}
+
+.overview {
+  margin: 0;
+  color: #2b3b55;
+  line-height: 1.45;
+  max-width: 78ch;
+}
+
+.empty {
+  color: var(--text);
+  text-align: center;
+  margin: 48px auto;
+  font-size: 1.05rem;
+  opacity: 0.85;
+}
